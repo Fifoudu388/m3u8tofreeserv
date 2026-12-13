@@ -1,0 +1,17 @@
+.git
+.gitignore
+.venv
+venv
+__pycache__
+*.pyc
+.tools
+data
+tmp
+.env
+.env.*
+!.env.example
+*.log
+*.mp4
+*.ts
+tests
+README.md
